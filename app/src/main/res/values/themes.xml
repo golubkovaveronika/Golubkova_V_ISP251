@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- Base application theme. -->
+    <style name="Theme.Golubkova_VISP251" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/primary</item>
+        <item name="android:windowBackground">@color/background</item>
+        <item name="android:textColor">@color/text_primary</item>
+        <item name="android:fontFamily">sans-serif-black</item>
+    </style>
+
+    <!-- Тема для диалогов -->
+    <style name="DarkDatePickerTheme" parent="Theme.AppCompat.Dialog">
+        <item name="android:windowBackground">@color/background</item>
+        <item name="android:textColor">@color/text_primary</item>
+        <item name="android:textColorPrimary">@color/text_primary</item>
+        <item name="android:textColorSecondary">@color/text_secondary</item>
+        <item name="colorAccent">@color/primary</item> <!-- Желтый текст кнопок -->
+        <item name="colorPrimary">@color/primary</item>
+        <item name="colorPrimaryDark">@color/primary</item>
+        <item name="android:buttonBarStyle">@style/ButtonBar</item>
+    </style>
+
+    <!-- Стиль для кнопок в диалогах -->
+    <style name="ButtonBar" parent="Widget.AppCompat.ButtonBar">
+        <item name="android:background">@color/background</item>
+        <item name="android:textColor">@color/primary</item> <!-- Желтый текст кнопок -->
+        <item name="android:gravity">center</item>
+    </style>
+
+</resources>

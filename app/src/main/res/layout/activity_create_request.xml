@@ -1,0 +1,133 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="@color/background"
+    android:padding="16dp">
+
+    <!-- Заголовок -->
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Golubkova_V.ISP251"
+        android:textSize="28sp"
+        android:textStyle="bold"
+        android:textColor="@color/text_primary"
+        android:gravity="center"
+        android:background="@drawable/yellow_rounded_background"
+        android:paddingVertical="12dp"
+        android:fontFamily="sans-serif-black" />
+
+    <!-- Заголовок страницы -->
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Создание заявки"
+        android:textSize="36sp"
+        android:textStyle="bold"
+        android:textColor="@color/text_primary"
+        android:gravity="center"
+        android:layout_marginTop="24dp"
+        android:layout_marginBottom="24dp"
+        android:fontFamily="sans-serif-black"
+        android:id="@+id/titleTextView" />
+
+    <!-- Описание проблемы -->
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Описание проблемы"
+        android:textSize="18sp"
+        android:textColor="@color/text_primary"
+        android:layout_marginBottom="8dp" />
+
+    <EditText
+        android:id="@+id/editDescription"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@drawable/yellow_rounded_background"
+        android:padding="12dp"
+        android:textColor="@color/button_text"
+        android:textSize="16sp"
+        android:hint="Ввод текста"
+        android:layout_marginBottom="24dp" />
+
+    <!-- Адрес -->
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Адрес"
+        android:textSize="18sp"
+        android:textColor="@color/text_primary"
+        android:layout_marginBottom="8dp" />
+
+    <EditText
+        android:id="@+id/editAddress"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@drawable/yellow_rounded_background"
+        android:padding="12dp"
+        android:textColor="@color/button_text"
+        android:textSize="16sp"
+        android:hint="Ввод текста"
+        android:layout_marginBottom="24dp" />
+
+    <!-- Дата -->
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Дата"
+        android:textSize="18sp"
+        android:textColor="@color/text_primary"
+        android:layout_marginBottom="8dp" />
+
+    <Button
+        android:id="@+id/btnSelectDate"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@drawable/yellow_rounded_background"
+        android:text="Выбрать дату"
+        android:textColor="@color/button_text"
+        android:textSize="16sp"
+        android:padding="12dp"
+        android:layout_marginBottom="24dp"
+        android:gravity="start" />
+
+    <!-- Время -->
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Время"
+        android:textSize="18sp"
+        android:textColor="@color/text_primary"
+        android:layout_marginBottom="8dp" />
+
+    <Button
+        android:id="@+id/btnSelectTime"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@drawable/yellow_rounded_background"
+        android:text="Выбрать время"
+        android:textColor="@color/button_text"
+        android:textSize="16sp"
+        android:padding="12dp"
+        android:layout_marginBottom="24dp"
+        android:gravity="start" />
+
+
+    <!-- Кнопка Отправить -->
+    <Button
+        android:id="@+id/btnSubmit"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@drawable/yellow_rounded_background"
+        android:text="Отправить"
+        android:textColor="@color/button_text"
+        android:textSize="18sp"
+        android:textStyle="bold"
+        android:padding="16dp"
+        android:layout_marginTop="24dp"
+        android:fontFamily="sans-serif-black" />
+
+</LinearLayout>

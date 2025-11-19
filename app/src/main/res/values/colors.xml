@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="primary">#FFD700</color>          <!-- Ярко-жёлтый фон -->
+    <color name="background">#000000</color>        <!-- Чёрный фон -->
+    <color name="text_primary">#FFFFFF</color>       <!-- Белый текст -->
+    <color name="text_secondary">#CCCCCC</color>     <!-- Серый текст -->
+    <color name="divider">#444444</color>            <!-- Тёмно-серая линия -->
+    <color name="button_background">#FFD700</color> <!-- Жёлтый фон кнопок -->
+    <color name="button_text">#000000</color>       <!-- Чёрный текст на кнопках -->
+</resources>

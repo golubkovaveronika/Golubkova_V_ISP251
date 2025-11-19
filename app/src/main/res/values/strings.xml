@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">Golubkova_V.ISP251</string>
+    <string name="select_date">Выбрать даты</string>
+    <string name="select_time">Выбрать время</string>
+</resources>

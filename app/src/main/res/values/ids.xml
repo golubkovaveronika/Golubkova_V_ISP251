@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <item name="searchEditText" type="id" />
+    <item name="btnRepairPC" type="id" />
+    <item name="btnRepairLaptop" type="id" />
+    <item name="btnInstallOS" type="id" />
+    <item name="btnVirusClean" type="id" />
+    <item name="editDescription" type="id" />
+    <item name="editAddress" type="id" />
+    <item name="btnSubmit" type="id" />
+    <item name="titleTextView" type="id" />
+    <item name="btnSelectDate" type="id" />
+    <item name="btnSelectTime" type="id" />
+    <item name="btnProfile" type="id" />
+</resources>
